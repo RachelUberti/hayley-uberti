@@ -16,7 +16,10 @@ blueprint:
   include_background_image: false
   background_image_path:
   content_blocks: bookshop:cloudcannon/structural/content_blocks
-
+  curved_edges: false
+  overlap_previous: false
+  z_index_10: false
+  
 # Overrides any fields in the blueprint when viewing this component in the component browser
 preview:
 
@@ -42,4 +45,6 @@ _inputs:
   background_overlay:
     hidden: "include_background_overlay"
   curved_edges:
+    type: switch
+  overlap_previous:
     type: switch

@@ -2,17 +2,17 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border-radius: var(--radius);
+    border-radius: var(--radius-large);
     box-sizing: border-box;
 
     text-decoration: none;
     font-size: var(--font-size-ui);
     font-weight: var(--font-weight-ui);
-    padding: 20px 40px;
-    height: 60px;
+    padding: 12px 16px;
+    height: 48px;
 
-    color: var(--color-light);
-    background-color: var(--color-primary);
+    color: var(--color-body);
+    background-color: var(--color-primary-hay);
 
     &.--responsive {
         width: fit-content;
@@ -23,7 +23,7 @@
     }
 
     &:hover {
-        background-color: #000000;
+        background-color: var(--color-primary-hover-hay);
     }
 
     &:active {
@@ -32,8 +32,9 @@
 
 
     &.--secondary {
-        color: var(--color-primary);
-        background-color: var(--color-secondary);
+        color: var(--color-body);
+        background-color: transparent;
+        border: 1px solid var(--color-body);
         &:hover {
             background-color: var(--color-secondary-dark);
         }

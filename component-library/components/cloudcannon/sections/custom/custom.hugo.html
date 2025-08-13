@@ -1,12 +1,6 @@
-<section class="c-custom-section">
+<section class="c-custom-section {{ if or .curved_edges .style.curved_edges }}--curved-edges{{ end }} {{ if or .overlap_previous .style.overlap_previous }}--overlap-previous{{ end }} {{ if or .z_index_10 .style.z_index_10 }}--z-index-10{{ end }}">
     <div class="__content-wrapper"
-        style="
-        {{ if .include_background_color }} background-color: {{ .background_color }}; {{ end }}
-        {{ if .include_background_image }}
-            background-image: url({{ .background_image_path }});
-            background-size: cover;
-        {{ end }}"
-        >
+        style="{{ if .include_background_color }}background-color: {{ .background_color }};{{ end }}{{ if .include_background_image }} background-image: url('{{ .background_image_path }}'); background-size: cover;{{ end }}">
         {{ with .content_blocks }}
             {{ partial "bookshop" . }}
         {{ end }}
