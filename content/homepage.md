@@ -11,28 +11,17 @@ seo:
 sections:
   - _bookshop_name: cloudcannon/sections/hero-full-width
     content:
-      logo:
-        path:
+      logo: 
+        path: 
         alt:
+      heading: Embrace your essence
+      paragraph: >-
+        Rooted in authenticity and presence. Join me to explore mindful movement and self-discovery.
       blocks:
-        - _bookshop_name: cloudcannon/simple/headline
-          content:
-            text: Embrace your essence
-          style:
-            heading_level: h2
-            text_color: Secondary
-        - _bookshop_name: cloudcannon/simple/button
-          content:
-            text: Learn more
-            url: /
-            open_in_new_tab: false
-          style:
-            type: Primary
-            size: Responsive
-            disabled: false
+
     style:
       content_width: Small
-      content_alignment: Center
+      content_alignment: Left
       include_background_color: false
       background_color: '#F0F0F0'
       include_background_image: true
@@ -71,6 +60,15 @@ sections:
                   content:
                     text: >-
                       Hello, my name is Hayley Uberti. My journey from professional dancer to yoga and dance instructor is rooted in healing and transformation. With two decades of dance experience and training from a traditional yoga master in India, I guide you to discover your inner rhythm and find balance. Join me for transformative retreats and classes
+                - _bookshop_name: cloudcannon/simple/button
+                  content:
+                    text: Learn more 
+                    url: /
+                    open_in_new_tab: false
+                  style:
+                    type: Primary
+                    size: Responsive
+                    disabled: false
             style:
               flow: Vertical
               vertical_alignment: Top
@@ -113,6 +111,15 @@ sections:
                   content:
                     text: >-
                       Discover the harmonious blend of movement and mindfulness. Hayley's offerings weave together her extensive experience in dance and yoga, creating a holistic path to well-being. Explore the transformative power of both practices.
+                - _bookshop_name: cloudcannon/simple/button
+                  content:
+                    text: Learn more 
+                    url: /
+                    open_in_new_tab: false
+                  style:
+                    type: Secondary
+                    size: Responsive
+                    disabled: false
             style:
               flow: Vertical
               vertical_alignment: Top
