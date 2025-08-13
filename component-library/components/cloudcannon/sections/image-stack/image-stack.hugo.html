@@ -1,27 +1,18 @@
 <div class="c-image-stack {{ if .style.curved_edges }}--curved-edges{{ end }} {{ if .style.overlap_previous }}--overlap-previous{{ end }} {{ if .style.z_index_10 }}--z-index-10{{ end }}">
-    <div class="__image-content-wrapper">
-        <img class="{{ if .style.shadow }} --with-shadow{{ end }}"
-            loading="lazy"
-            src="{{ .content.path_1 }}"
-            alt="{{ .content.alt }}"
-        />
-        <div class="__text">
-            {{ range .content.blocks }}
-                {{ partial "bookshop" . }}
-            {{ end }}
+    {{ $items := .content.items }}
+    {{ range $index, $item := $items }}
+        {{ if gt $index 0 }}<hr>{{ end }}
+        <div class="__image-content-wrapper">
+            <img class="{{ if $.style.shadow }} --with-shadow{{ end }}"
+                loading="lazy"
+                src="{{ $item.image.path }}"
+                alt="{{ $item.image.alt }}"
+            />
+            <div class="__text">
+                {{ range $item.blocks }}
+                    {{ partial "bookshop" . }}
+                {{ end }}
+            </div>
         </div>
-    </div>
-    <hr>
-    <div class="__image-content-wrapper">
-        <img class="{{ if .style.shadow }} --with-shadow{{ end }}"
-            loading="lazy"
-            src="{{ .content.path_2 }}"
-            alt="{{ .content.alt }}"
-        />
-        <div class="__text">
-            {{ range .content.blocks_2 }}
-                {{ partial "bookshop" . }}
-            {{ end }}
-        </div>
-    </div>
+    {{ end }}
 </div>

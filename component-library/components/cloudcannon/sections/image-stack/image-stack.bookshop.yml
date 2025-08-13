@@ -9,11 +9,55 @@ spec:
 
 # Defines the structure of this component, as well as the default values
 blueprint:
-
+  content:
+    items:
+      - image:
+          path:
+          alt:
+        blocks:
+          - bookshop:structure:simple_blocks!(cloudcannon/simple/headline)
+          - bookshop:structure:simple_blocks!(cloudcannon/simple/paragraph)
 
 # Overrides any fields in the blueprint when viewing this component in the component browser
 preview:
-
+  content:
+    items:
+      - image:
+          path: /uploads/profile-hayley.webp
+          alt: Example image
+        blocks:
+          - _bookshop_name: cloudcannon/simple/headline
+            content:
+              text: Yoga
+            style:
+              heading_level: h4
+              text_color: Primary
+          - _bookshop_name: cloudcannon/simple/paragraph
+            content:
+              text: >-
+                Rooted in traditional Hatha and enriched by advanced training.
+      - image:
+          path: /uploads/profile-hayley.webp
+          alt: Example image
+        blocks:
+          - _bookshop_name: cloudcannon/simple/headline
+            content:
+              text: Dance
+            style:
+              heading_level: h4
+              text_color: Primary
+          - _bookshop_name: cloudcannon/simple/paragraph
+            content:
+              text: >-
+                From a foundation in professional contemporary dance.
 
 # Any extra CloudCannon inputs configuration to apply to the blueprint
 _inputs:
+  items:
+    type: array
+  image:
+    type: object
+  path:
+    type: image
+  alt:
+    type: text
