@@ -1,0 +1,7 @@
+<div class="c-image-circle {{ if eq .style.shape "Rounded" }}--shape-rounded{{ else }}--shape-circle{{ end }}">
+    <img class="{{ if .style.shadow }} --with-shadow{{ end }}"
+        loading="lazy"
+        src="{{ .content.path }}"
+        alt="{{ .content.alt }}"
+    />
+</div>
