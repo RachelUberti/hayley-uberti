@@ -5,11 +5,13 @@
             <img src="{{ .style.background_image_path }}">
         {{ end }}
         {{ if .style.include_background_overlay }}
-            <div class="__gradient-overlay"
-                    {{ if eq .style.background_overlay.gradient_type "Linear" }} class="gradient" style="background-image: linear-gradient(to right, {{ .style.background_overlay.color | safeCSS }}, rgba(0,0,0,0));" {{ end }}
-                    {{ if eq .style.background_overlay.gradient_type "Radial" }} class="gradient" style="background-image: radial-gradient(circle at  left top, {{ .style.background_overlay.color | safeCSS }}, rgba(0,0,0,0));" {{ end }}
-                    {{ if eq .style.background_overlay.gradient_type "Solid" }} class="gradient" style="background-color: {{ .style.background_overlay.color | safeCSS }};" {{ end }}
-            ></div>
+            {{ if eq .style.background_overlay.gradient_type "Linear" }}
+                <div class="__gradient-overlay gradient" style="background-image: linear-gradient(to right, {{ .style.background_overlay.color | safeCSS }}, rgba(0,0,0,0));"></div>
+            {{ else if eq .style.background_overlay.gradient_type "Radial" }}
+                <div class="__gradient-overlay gradient" style="background-image: radial-gradient(circle at center, rgba(0,0,0,0) 45%, {{ .style.background_overlay.color | safeCSS }} 100%); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); opacity: 0.95;"></div>
+            {{ else if eq .style.background_overlay.gradient_type "Solid" }}
+                <div class="__gradient-overlay gradient" style="background-color: {{ .style.background_overlay.color | safeCSS }};"></div>
+            {{ end }}
         {{ end }}
     <div class="__content-wrapper  --{{ .style.content_alignment | lower }} --{{ .style.vertical_alignment | lower }}">
         <div class="__content --{{ .style.content_width | lower }}">
@@ -25,6 +27,9 @@
             {{ range .content.blocks }}
                 {{ partial "bookshop" . }}
             {{ end }}
+            <div class="moon">
+                <div class="disc"></div>
+            </div>
         </div>
     </div>
 </section>
