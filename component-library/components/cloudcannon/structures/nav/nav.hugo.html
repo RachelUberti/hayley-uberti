@@ -1,8 +1,26 @@
-<nav class="c-nav">
-    <img class="__logo" src="{{ .content.logo }}">
+<nav class="c-nav" id="site-nav">
+    <div class="__brand">
+        <img class="__logo" src="{{ .content.logo }}" alt="{{ site.Data.company.name }}">
+        <p class="__name">{{ site.Data.company.name }}</p>
+    </div>
     <ul class="__links">
         {{ range .content.links }}
             <li><a href="{{ .url }}">{{ .name }}</a></li>
         {{ end }}
     </ul>
 </nav>
+<script>
+  (function(){
+    var nav = document.getElementById('site-nav');
+    if (!nav) return;
+    function onScroll(){
+      if (window.scrollY > 10) {
+        nav.classList.add('is-scrolled');
+      } else {
+        nav.classList.remove('is-scrolled');
+      }
+    }
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  })();
+</script>

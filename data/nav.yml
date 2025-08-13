@@ -1,9 +1,11 @@
 links:
-  - name: Features
+  - name: Home
     url: /
-  - name: Blog
-    url: /
-  - name: Documentation
-    url: /
+  - name: About
+    url: /about/
+  - name: Offerings
+    url: /offerings/
+  - name: Retreats
+    url: /retreats/
   - name: Contact
-    url: /
+    url: /contact/

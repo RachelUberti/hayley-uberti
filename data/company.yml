@@ -1,5 +1,5 @@
-name: Company name
-logo: /uploads/logo.svg
+name: Hayley Uberti
+logo: /uploads/logo-black.svg
 _inputs:
   logo:
     type: image

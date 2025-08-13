@@ -70,6 +70,7 @@
 </head>
 
 <body>
+    {{ partial "bookshop" (dict "_bookshop_name" "cloudcannon/structures/nav" "content" (dict "logo" .Site.Data.company.logo "links" .Site.Data.nav.links)) }}
     <main>
         {{ block "main" . }}{{ end }}
     </main>
