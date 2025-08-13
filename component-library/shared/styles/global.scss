@@ -24,6 +24,10 @@
     --color-primary-dark: #000000;
     --color-primary-light: #666666;
 
+    --color-primary-hay: #E3D9CA;
+    --color-primary-hover-hay: #D9C6A5;
+    --color-secondary-hay: #596C68;
+
     --color-secondary: #E9E9E9;
     --color-secondary-dark: #CCCCCC;
     --color-secondary-light: #EEEEEE;
@@ -33,6 +37,8 @@
 
     --radius: 12px;
     --radius-image: 20px;
+    --radius-image-large: 70px;
+    --radius-large: 30px;
 }
 
 $breakpoint-mobile: 599px;
@@ -57,12 +63,11 @@ body {
     font-size: var(--font-size-body);
     line-height: var(--line-height-body);
     color: var(--color-body);
+    margin: 0px;
 }
 
 section {
-    max-width: 1200px;
     margin: 0 auto;
-    margin-top: 40px;
 }
 
 h1 {
