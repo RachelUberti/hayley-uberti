@@ -1,38 +1,86 @@
 .c-footer {
     width: 100%;
     margin: 0px auto;
+    padding: 60px 120px;
+    box-sizing: border-box;
+    background: var(--color-primary-dark);
 
-    .__navigation {
+    .__top-row {
         display: flex;
-        gap: 60px;
-        .__column {
-            max-width: 255px;
-            width: 100%;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 40px;
+        margin-bottom: 48px;
 
-            p {
-                font-size: var(--font-size-small);
-                font-weight: var(--font-weight-large);
-                margin: 0;
-                margin-bottom: 20px;
+        .__brand {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+
+            img {
+                width: 70px;
+                height: auto;
+                display: block;
             }
 
-            .__link-list {
-                display: flex;
-                flex-direction: column;
-                gap: 20px;
-                list-style-type: none;
-                padding: 0;
+            p {
                 margin: 0;
+                color: var(--color-body);
+                max-width: 420px;
+            }
+        }
+    }
 
-                li a {
-                    color: var(--color-body);
-                    text-decoration: none;
-                }
+    .__socials {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 12px;
+
+        ul {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li img {
+                width: 28px;
+                height: 28px;
+                display: block;
+                filter: brightness(0) invert(1);
+            }
+        }
+
+        .__credit {
+            margin: 0;
+            color: var(--color-light);
+            opacity: 0.9;
+            font-size: 12px;
+        }
+    }
+
+    .__sitemap {
+        margin: 24px 0 8px;
+        ul {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            a {
+                color: var(--color-light);
+                text-decoration: none;
+                opacity: 0.95;
             }
         }
     }
 
     .__terms-and-conditions {
+        border-top: 2px solid var(--color-secondary-hay);
+        padding-top: 16px;
         .__link-list {
             display: flex;
             gap: 25px;
@@ -43,11 +91,11 @@
             li:first-child {
                 list-style-type: none;
             }
-
-            li a {
-                color: var(--color-body);
-                text-decoration: none;
-            }
         }
+    }
+
+    .__link-list-item {
+        color: var(--color-light);
+        opacity: 0.25;
     }
 }

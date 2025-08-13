@@ -1,23 +1,36 @@
 <footer class="c-footer">
-    <nav class="__navigation">
-        {{ range .content.navigation_links }}
-            <div class="__column">
-                <p>{{ .page_name }}</p>
-                <ul class="__link-list">
-                    {{ range .links }}
-                        <li><a href="{{ .url }}">{{ .name }}</a></li>
-                    {{ end }}
-                </ul>
-            </div>
-        {{ end }}
-    </nav>
-    {{ partial "bookshop" (slice "cloudcannon/sections/spacer" (dict "height" 120) )}}
-    <div class="__terms-and-conditions">
-        <ul class="__link-list">
-            <li>&copy 2022 {{ .content.company_name }}</li>
-            {{ range .content.terms_and_conditions_links }}
+    <div class="__top-row">
+        <div class="__brand">
+            {{ with site.Data.company.logo }}
+                <img src="/uploads/logo-white.svg" alt="{{ site.Data.company.name }}" />
+            {{ end }}
+        </div>
+        <div class="__socials">
+            <ul>
+                {{ range .content.social_links }}
+                    <li>
+                        <a href="{{ .url }}" {{ if .open_in_new_tab }}rel="noopener" target="_blank"{{ end }}>
+                            <img src="{{ .logo }}" alt="{{ .alt }}" />
+                        </a>
+                    </li>
+                {{ end }}
+            </ul>
+            {{ if .content.contact }}
+                <p class="__credit">{{ .content.contact }}</p>
+            {{ end }}
+        </div>
+    </div>
+    <nav class="__sitemap">
+        <ul>
+            {{ range .content.sitemap_links }}
                 <li><a href="{{ .url }}">{{ .name }}</a></li>
             {{ end }}
+        </ul>
+    </nav>
+    <div class="__terms-and-conditions">
+        <ul class="__link-list">
+            <li>&copy {{ now.Year }} {{ .content.company_name }}</li>
+            <li>Developed by <a class="__link-list-item" href="https://racheluberti.com">Rachel Uberti</a></li>
         </ul>
     </div>
 </footer>

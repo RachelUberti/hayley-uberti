@@ -1,46 +1,26 @@
-navigation_links:
-  - page_name: Page
-    links:
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-  - page_name: Page
-    links:
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-  - page_name: Page
-    links:
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-  - page_name: Page
-    links:
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-      - name: Subpage, section or anchor
-        url: /
-terms_and_conditions_links:
-  - name: Privacy
+sitemap_links:
+  - name: Home
     url: /
-  - name: Terms
-    url: /
-  - name: Sitemap
-    url: /
+  - name: About
+    url: /about/
+  - name: Offerings
+    url: /offerings/
+  - name: Retreats
+    url: /retreats/
+  - name: Contact
+    url: /contact/
+social_links:
+  - logo: /uploads/facebook.svg
+    alt: Facebook
+    url: https://facebook.com
+    open_in_new_tab: true
+  - logo: /uploads/instagram.svg
+    alt: Instagram
+    url: https://instagram.com
+    open_in_new_tab: true
+  - logo: /uploads/email.svg
+    alt: Email
+    url: mailto:hello@example.com
+    open_in_new_tab: false
+company_name: Hayley Uberti
+contact: Connect with me
