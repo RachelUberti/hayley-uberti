@@ -1,9 +1,7 @@
 <section class="c-hero-full-width {{ if .style.curved_edges }}--curved-edges{{ end }} {{ if .style.overlap_previous }}--overlap-previous{{ end }}">
-
         {{ if .style.include_background_image }}
             <img src="{{ .style.background_image_path }}">
         {{ end }}
-        {{/* Background overlay intentionally omitted in this variant to simplify hero heading/paragraph usage */}}
     <div class="__content-wrapper  --{{ .style.content_alignment | lower }} --{{ .style.vertical_alignment | lower }}">
         <div class="__content">
             {{ if .content.logo.path }}
@@ -26,6 +24,10 @@
             {{ range .content.blocks }}
                 {{ partial "bookshop" . }}
             {{ end }}
+            
         </div>
+        <svg class="__circle" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <circle cx="100" cy="100" r="70" pathLength="360" />
+        </svg>
     </div>
 </section>

@@ -3,7 +3,7 @@
     position: relative;
     min-height: 380px;
     overflow: hidden;
-    
+    z-index: 40;
     
     &.--curved-edges {
         border-radius: 0 0 50px 50px;
@@ -95,17 +95,48 @@
             width: 100%;
             box-sizing: border-box;
             gap: 40px;
+            position: relative;
+            z-index: 1;
         }
     }
 
     .c-hero-heading {
         font-family: var(--font-family-hero);
-        font-size: var(--font-size-large);
+        font-size: var(--font-size-extra-large);
         font-weight: var(--font-weight-medium);
         line-height: var(--line-height-large);
         margin: 0;
         color: var(--color-primary);
+        position: relative;
+        overflow: visible; /* avoid clipping descenders and first character */
+        background: linear-gradient(90deg, #000, #fff, #000);
+        background-repeat: no-repeat;
+        background-size: 80%;
+        animation: hero-text-once 2.2s ease-out forwards; /* run once and keep visible */
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: rgba(255, 255, 255, 0);
+        }
+        
+        @keyframes hero-text-once {
+        0% {
+            background-position: -500%;
+            -webkit-text-fill-color: rgba(255, 255, 255, 0);
+        }
+        80% {
+            background-position: 500%;
+        }
+        99% {
+            background: none;
+            background-clip: initial;
+            -webkit-background-clip: initial;
+        }
+        100% {
+            -webkit-text-fill-color: var(--color-primary);
+            background: none;
+        }
     }
+    
 
     .c-hero-paragraph {
         font-family: var(--font-family);
@@ -114,4 +145,36 @@
         color: var(--color-body);
         max-width: 720px;
     }
+
+    .__circle {
+        position: absolute;
+        right: 120px;
+        top: -40px;
+        width: 280px;
+        height: 280px;
+        pointer-events: none;
+        z-index: 0;
+
+        circle {
+            fill: transparent;
+            stroke: #E3D9CA;
+            stroke-width: 12px;
+            stroke-linecap: butt;
+            stroke-dasharray: 3, 12;
+            animation: hero-circle-dash 4s linear infinite;
+        }
+
+        animation: hero-circle-spin 60s linear infinite;
+        transform-origin: center;
+    }
+
+    @keyframes hero-circle-spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+
+    @keyframes hero-circle-dash {
+        to { stroke-dashoffset: -30; }
+    }
+        
 }
