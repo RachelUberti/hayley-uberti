@@ -1,0 +1,27 @@
+<div class="c-image-stack {{ if .style.curved_edges }}--curved-edges{{ end }} {{ if .style.overlap_previous }}--overlap-previous{{ end }} {{ if .style.z_index_10 }}--z-index-10{{ end }}">
+    <div class="__image-content-wrapper">
+        <img class="{{ if .style.shadow }} --with-shadow{{ end }}"
+            loading="lazy"
+            src="{{ .content.path_1 }}"
+            alt="{{ .content.alt }}"
+        />
+        <div class="__text">
+            {{ range .content.blocks }}
+                {{ partial "bookshop" . }}
+            {{ end }}
+        </div>
+    </div>
+    <hr>
+    <div class="__image-content-wrapper">
+        <img class="{{ if .style.shadow }} --with-shadow{{ end }}"
+            loading="lazy"
+            src="{{ .content.path_2 }}"
+            alt="{{ .content.alt }}"
+        />
+        <div class="__text">
+            {{ range .content.blocks_2 }}
+                {{ partial "bookshop" . }}
+            {{ end }}
+        </div>
+    </div>
+</div>

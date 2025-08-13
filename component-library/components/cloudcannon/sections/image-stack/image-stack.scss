@@ -1,0 +1,41 @@
+.c-image-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+
+    .__image-content-wrapper {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;    
+        gap: 32px;
+    }
+
+    .__text {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    img {
+        width: 140px;
+        aspect-ratio: 1 / 1;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+
+        &.--with-shadow {
+            filter: drop-shadow(0px 0px 24px rgba(0, 0, 0, 0.15));
+        }
+    }
+
+    hr {
+        width: 100%;
+        height: 3px;
+        border: 0;
+        border-radius: 2px;
+        background: var(--color-secondary-hay);
+        opacity: 1;
+        margin: 8px 0;
+    }
+}
