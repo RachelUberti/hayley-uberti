@@ -13,8 +13,9 @@ blueprint:
     logo:
       path:
       alt:
+    heading:
+    paragraph:
     blocks:
-      - bookshop:structure:simple_blocks!(cloudcannon/simple/headline)
       - bookshop:structure:simple_blocks!(cloudcannon/simple/button)
   style:
     content_width: Large
@@ -39,6 +40,10 @@ preview:
 
 # Any extra CloudCannon inputs configuration to apply to the blueprint
 _inputs:
+  heading:
+    type: text
+  paragraph:
+    type: markdown
   content_width:
     type: choice
     options:
