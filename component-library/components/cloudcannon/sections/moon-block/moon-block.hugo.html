@@ -1,0 +1,94 @@
+<section class="c-moon-block {{ if .style.curved_edges }}--curved-edges{{ end }} {{ if .style.overlap_previous }}--overlap-previous{{ end }} {{ if .style.z_index_10 }}--z-index-10{{ end }}"  style="
+    {{ if .style.include_background_color }} background-color: {{ .style.background_color }}; {{ end }}">
+
+        {{ if .style.include_background_image }}
+            <img src="{{ .style.background_image_path }}">
+        {{ end }}
+        {{ if .style.include_background_overlay }}
+            {{ if eq .style.background_overlay.gradient_type "Linear" }}
+                <div class="__gradient-overlay gradient" style="background-image: linear-gradient(to right, {{ .style.background_overlay.color | safeCSS }}, rgba(0,0,0,0));"></div>
+            {{ else if eq .style.background_overlay.gradient_type "Radial" }}
+                <div class="__gradient-overlay gradient" style="background-image: radial-gradient(circle at center, rgba(0,0,0,0) 45%, {{ .style.background_overlay.color | safeCSS }} 100%); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); opacity: 0.95;"></div>
+            {{ else if eq .style.background_overlay.gradient_type "Solid" }}
+                <div class="__gradient-overlay gradient" style="background-color: {{ .style.background_overlay.color | safeCSS }};"></div>
+            {{ end }}
+        {{ end }}
+    <div class="__content-wrapper  --{{ .style.content_alignment | lower }} --{{ .style.vertical_alignment | lower }}">
+        <div class="__content --{{ .style.content_width | lower }}">
+            {{ if .content.logo.path }}
+                <div class="__logo">
+                    <img
+                        loading="lazy"
+                        src="{{ .content.logo.path }}"
+                        alt="{{ .content.logo.alt }}"
+                    />
+                </div>
+            {{ end }}
+            {{ range .content.blocks }}
+                {{ partial "bookshop" . }}
+            {{ end }}
+            <div class="moon-group">
+                <!-- Left side (outer → inner), tips face outward: thin (70), medium (62), fat (54) -->
+                <svg class="phase phase--flip" viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                        <mask id="mask-lfat">
+                            <rect width="100" height="100" fill="white"/>
+                            <circle cx="56" cy="50" r="45" fill="black"/>
+                        </mask>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#444444" mask="url(#mask-lfat)"/>
+                </svg>
+                <svg class="phase phase--flip" viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                        <mask id="mask-l2">
+                            <rect width="100" height="100" fill="white"/>
+                            <circle cx="70" cy="50" r="45" fill="black"/>
+                        </mask>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#444444" mask="url(#mask-l2)"/>
+                </svg>
+                <svg class="phase phase--flip" viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                        <mask id="mask-l3">
+                            <rect width="100" height="100" fill="white"/>
+                            <circle cx="80" cy="50" r="45" fill="black"/>
+                        </mask>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#444444" mask="url(#mask-l3)"/>
+                </svg>
+                <div class="moon">
+                    <div class="disc"></div>
+                </div>
+                <!-- Right phases: thick, medium, thin (mirrored) -->
+                <!-- Right side (outer → inner): was [r3,r2,r1]; now [r2,r1,rfat] with fatter closest to moon -->
+                <svg class="phase phase--flip" viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                        <mask id="mask-r2">
+                            <rect width="100" height="100" fill="white"/>
+                            <circle cx="20" cy="50" r="45" fill="black"/>
+                        </mask>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#444444" mask="url(#mask-r2)"/>
+                </svg>
+                <svg class="phase phase--flip" viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                        <mask id="mask-r1">
+                            <rect width="100" height="100" fill="white"/>
+                            <circle cx="30" cy="50" r="45" fill="black"/>
+                        </mask>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#444444" mask="url(#mask-r1)"/>
+                </svg>
+                <svg class="phase phase--flip" viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                        <mask id="mask-rfat">
+                            <rect width="100" height="100" fill="white"/>
+                            <circle cx="44" cy="50" r="45" fill="black"/>
+                        </mask>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" fill="#444444" mask="url(#mask-rfat)"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+</section>
