@@ -94,7 +94,6 @@
             gap: 10px;
             width: 100%;
             box-sizing: border-box;
-            gap: 40px;
             position: relative;
             z-index: 1;
         }
@@ -104,37 +103,22 @@
         font-family: var(--font-family-hero);
         font-size: var(--font-size-extra-large);
         font-weight: var(--font-weight-medium);
-        line-height: var(--line-height-large);
+        line-height: var(--line-height-extra-large);
         margin: 0;
         color: var(--color-primary);
         position: relative;
-        overflow: visible; /* avoid clipping descenders and first character */
-        background: linear-gradient(90deg, #000, #fff, #000);
-        background-repeat: no-repeat;
-        background-size: 80%;
-        animation: hero-text-once 2.2s ease-out forwards; /* run once and keep visible */
-        background-clip: text;
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: rgba(255, 255, 255, 0);
-        }
-        
-        @keyframes hero-text-once {
-        0% {
-            background-position: -500%;
-            -webkit-text-fill-color: rgba(255, 255, 255, 0);
-        }
-        80% {
-            background-position: 500%;
-        }
-        99% {
-            background: none;
-            background-clip: initial;
-            -webkit-background-clip: initial;
-        }
-        100% {
-            -webkit-text-fill-color: var(--color-primary);
-            background: none;
-        }
+        overflow: visible;
+        padding: 2px 2px 8px 2px; 
+        clip-path: inset(0 100% 0 0);
+        opacity: 0;
+        animation: hero-heading-reveal 1200ms ease-out forwards;
+        will-change: clip-path, opacity;
+    }
+
+    @keyframes hero-heading-reveal {
+        0% { opacity: 0; clip-path: inset(0 100% 0 0); }
+        10% { opacity: 1; }
+        100% { opacity: 1; clip-path: inset(-4px -4px -4px -4px); }
     }
     
 
