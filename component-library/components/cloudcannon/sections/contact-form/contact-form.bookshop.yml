@@ -1,0 +1,92 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - sections
+  label: "Contact Form"
+  description: Contact form with customizable fields and styling
+  icon:
+  tags: []
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  content:
+    logo:
+      path:
+      alt:
+    blocks:
+      - bookshop:structure:simple_blocks!(cloudcannon/simple/headline)
+      - bookshop:structure:simple_blocks!(cloudcannon/simple/paragraph)
+    form_action: "#"
+    submit_text: "Send message"
+  style:
+    content_width: Small
+    content_alignment: Center
+    vertical_alignment: Middle
+    include_background_color: false
+    background_color: "#FFFFFF"
+
+# Overrides any fields in the blueprint when viewing this component in the component browser
+preview:
+  content:
+    blocks:
+      - _bookshop_name: cloudcannon/simple/headline
+        content:
+          text: Contact me
+        style:
+          heading_level: h2
+          text_color: Primary
+          font_type: Secondary
+      - _bookshop_name: cloudcannon/simple/paragraph
+        content:
+          text: I'd love to hear from you! Whether you have questions about classes, retreats, or simply want to connect, please fill out the form below. I'll get back to you as soon as possible.
+        style:
+          content_alignment: Center
+    submit_text: "Send message"
+
+# Any extra CloudCannon inputs configuration to apply to the blueprint
+_inputs:
+  content_width:
+    type: choice
+    options:
+      values:
+        - name: Small
+          icon: width_normal
+        - name: Medium
+          icon: width_wide
+        - name: Large
+          icon: rectangle
+  content_alignment:
+    type: choice
+    options:
+      text_key: false
+      value_key: name
+      values:
+        - icon: align_horizontal_left
+          name: Left
+        - icon: align_horizontal_center
+          name: Center
+        - icon: align_horizontal_right
+          name: Right
+  vertical_alignment:
+    type: choice
+    options:
+      text_key: false
+      value_key: name
+      values:
+        - icon: align_vertical_top
+          name: Top
+        - icon: align_vertical_center
+          name: Middle
+        - icon: align_vertical_bottom
+          name: Bottom
+  include_background_color:
+    type: switch
+  background_color:
+    type: color
+    hidden: "include_background_color"
+  form_action:
+    type: text
+    comment: The URL where the form will be submitted (e.g., your form processing service)
+  submit_text:
+    type: text
+    comment: The text displayed on the submit button

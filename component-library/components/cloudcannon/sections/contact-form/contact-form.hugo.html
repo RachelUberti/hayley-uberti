@@ -1,0 +1,76 @@
+<section class="c-contact-form" style="
+    {{ if .style.include_background_color }} background-color: {{ .style.background_color }}; {{ end }}">
+    
+    <div class="__content-wrapper  --{{ .style.vertical_alignment | lower }}">
+        <div class="__content --{{ .style.content_width | lower }}">
+            {{ if .content.logo.path }}
+                <div class="__logo">
+                    <img
+                        loading="lazy"
+                        src="{{ .content.logo.path }}"
+                        alt="{{ .content.logo.alt }}"
+                    />
+                </div>
+            {{ end }}
+            
+            {{ range .content.blocks }}
+                {{ partial "bookshop" . }}
+            {{ end }}
+            
+            <form class="__form --{{ .style.content_alignment | lower }}" action="{{ .content.form_action | default "#" }}" method="POST">
+                <div class="__form-group">
+                    <label for="name" class="__label">First and last name</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        class="__input" 
+                        placeholder="First and last name"
+                        required
+                    />
+                </div>
+                
+                <div class="__form-group">
+                    <label for="phone" class="__label">Phone number</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        class="__input" 
+                        placeholder="Phone number"
+                    />
+                </div>
+                
+                <div class="__form-group">
+                    <label for="email" class="__label">Email address</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        class="__input" 
+                        placeholder="Email address"
+                        required
+                    />
+                </div>
+                
+                <div class="__form-group">
+                    <label for="message" class="__label">Message</label>
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        class="__textarea" 
+                        placeholder="Message"
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+                
+                <div class="__form-group">
+                    <button type="submit" class="__submit-button">
+                        {{ .content.submit_text | default "Send message" }}
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
