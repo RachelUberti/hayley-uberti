@@ -15,6 +15,7 @@ blueprint:
   style:
     heading_level: h1
     text_color: Primary
+    font_type: Primary
 
 # Overrides any fields in the blueprint when viewing this component in the component browser
 preview:
@@ -33,6 +34,12 @@ _inputs:
         - h3
         - h4
   text_color:
+    type: select
+    options:
+      values:
+        - Primary
+        - Secondary
+  font_type:
     type: select
     options:
       values:

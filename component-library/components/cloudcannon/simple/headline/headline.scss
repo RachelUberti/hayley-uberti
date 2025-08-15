@@ -8,4 +8,11 @@
     &.--secondary {
         color: var(--color-secondary);
     }
+
+    &.--primary-font {
+        font-family: var(--font-family);
+    }
+    &.--secondary-font {
+        font-family: var(--font-family-hero);
+    }
 }
