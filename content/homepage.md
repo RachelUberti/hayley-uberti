@@ -187,6 +187,10 @@ sections:
           style:
             heading_level: h2
             text_color: Primary
+        - _bookshop_name: cloudcannon/simple/paragraph
+          content:
+            text: >-
+              Ready to embark on a journey of movement and mindfulness? Hayley is here to answer your questions and help you find your way. Get in touch today!
     style:
       content_width: Small
       content_alignment: Center
