@@ -1,0 +1,26 @@
+<div class="c-video">
+    <video class="{{ if .style.shadow }} --with-shadow{{ end }}"
+        {{ if .style.autoplay }} autoplay{{ end }}
+        {{ if .style.muted }} muted{{ end }}
+        {{ if .style.loop }} loop{{ end }}
+        {{ if .style.controls }} controls{{ end }}
+        {{ if .style.playsinline }} playsinline{{ end }}
+        loading="lazy"
+        poster="{{ .content.poster }}"
+    >
+        {{ if .content.mp4 }}
+            <source src="{{ .content.mp4 }}" type="video/mp4">
+        {{ end }}
+        {{ if .content.webm }}
+            <source src="{{ .content.webm }}" type="video/webm">
+        {{ end }}
+        {{ if .content.ogg }}
+            <source src="{{ .content.ogg }}" type="video/ogg">
+        {{ end }}
+        {{ if .content.fallback_text }}
+            {{ .content.fallback_text }}
+        {{ else }}
+            Your browser does not support the video tag.
+        {{ end }}
+    </video>
+</div>

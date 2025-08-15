@@ -1,0 +1,37 @@
+.c-video {
+    margin: 0;
+    
+    video {
+        width: 100%;
+        height: auto;
+        border-radius: var(--radius-image);
+        display: block;
+        
+        &.--with-shadow {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        &.--small {
+            max-width: 300px;
+        }
+        
+        &.--medium {
+            max-width: 600px;
+        }
+        
+        &.--large {
+            max-width: 900px;
+        }
+    }
+    
+    // Responsive adjustments
+    @media screen and (max-width: 768px) {
+        video {
+            &.--small,
+            &.--medium,
+            &.--large {
+                max-width: 100%;
+            }
+        }
+    }
+}
