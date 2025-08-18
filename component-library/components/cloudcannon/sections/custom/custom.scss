@@ -22,4 +22,11 @@
         z-index: 10;
     }
 
+     // Mobile Responsive Adjustments
+     @media screen and (max-width: 768px) {
+        .__content-wrapper {
+            padding: 20px;
+        }
+     }
+
 }

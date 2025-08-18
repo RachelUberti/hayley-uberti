@@ -6,6 +6,11 @@
 	height: fit-content;
 	flex-flow: column wrap;
 
+	@media screen and (max-width: 599px) {
+		margin-top: 64px;
+		margin-bottom: 64px;
+	}
+
 	&.--vertical {
 		flex-direction: column;
 		row-gap: 20px;

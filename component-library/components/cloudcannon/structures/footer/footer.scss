@@ -5,6 +5,9 @@
     box-sizing: border-box;
     background: var(--color-primary-dark);
 
+    @media screen and (max-width: 768px) {
+        padding: 32px;
+    }
     .__top-row {
         display: flex;
         justify-content: space-between;
@@ -90,6 +93,12 @@
 
             li:first-child {
                 list-style-type: none;
+            }
+
+            @media screen and (max-width: 768px) {
+                flex-direction: column;
+                gap: 12px;
+                align-items: center;
             }
         }
     }
