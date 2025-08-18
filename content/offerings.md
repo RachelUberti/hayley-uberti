@@ -209,7 +209,16 @@ sections:
         - _bookshop_name: cloudcannon/simple/paragraph
           content:
             text: >-
-              Ready to embark on a journey of movement and mindfulness? Hayley is here to answer your questions and help you find your way. Get in touch today!
+              Ready to embark on a journey of movement and mindfulness? Hayley is here to help you find your way. 
+        - _bookshop_name: cloudcannon/simple/button
+          content:
+            text: Frequently asked questions
+            url: /contact/
+            open_in_new_tab: false
+          style:
+            type: Secondary
+            size: Responsive
+            disabled: false
     style:
       content_width: Small
       content_alignment: Center

@@ -49,6 +49,9 @@ sections:
           background_color: '#ffffff'
         content:
           blocks:
+            - _bookshop_name: cloudcannon/structural/spacer
+              style:
+                height: 64
             - _bookshop_name: cloudcannon/simple/paragraph
               content:
                 text: >-
@@ -67,21 +70,10 @@ sections:
 
                     **Experience:** twice-daily yoga sessions, wholesome chef prepared meals from fresh, locally sourced ingredients, stunning nature hikes, and personal free time to relax, explore, and enjoy indoor sauna bathing and outdoor pool time.
 
-
-                    We are currently curating the perfect week long experience so please drop us your email and you will be the first to know once we have finalised prices and details.
-
-
-                    For now, mark your calendars and start envisioning this special retreat in the heart of the Italian Alps with us 💚
-
-
-                    With love & excitement,
-
-
-                    Hayley & Deb xx
             - _bookshop_name: cloudcannon/simple/button
               content:
                 text: Contact for more information
-                url: /
+                url: /contact/
                 open_in_new_tab: false
               style:
                 type: Primary

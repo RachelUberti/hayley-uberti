@@ -35,7 +35,7 @@ sections:
       overlap_previous: false
       z_index_20: true
   - _bookshop_name: cloudcannon/sections/custom
-    section_name: My section
+    section_name: about
     include_background_color: true
     background_color: '#f5f5f5'
     include_background_image: false
@@ -60,15 +60,6 @@ sections:
                   content:
                     text: >-
                       Hello, my name is Hayley Uberti. My journey from professional dancer to yoga and dance instructor is rooted in healing and transformation. With two decades of dance experience and training from a traditional yoga master in India, I guide you to discover your inner rhythm and find balance. Join me for transformative retreats and classes
-                - _bookshop_name: cloudcannon/simple/button
-                  content:
-                    text: Learn more 
-                    url: /
-                    open_in_new_tab: false
-                  style:
-                    type: Primary
-                    size: Responsive
-                    disabled: false
             style:
               flow: Vertical
               vertical_alignment: Top
@@ -114,7 +105,7 @@ sections:
                 - _bookshop_name: cloudcannon/simple/button
                   content:
                     text: Learn more 
-                    url: /
+                    url: /offerings/
                     open_in_new_tab: false
                   style:
                     type: Secondary
@@ -175,6 +166,51 @@ sections:
         vertical_alignment: Middle
         custom_background_color: false
         background_color: '#ffffff'
+  - _bookshop_name: cloudcannon/structural/spacer
+    style:
+      height: 120
+  - _bookshop_name: cloudcannon/sections/gallery-grid
+    content:
+      images: 
+        - _bookshop_name: cloudcannon/image
+          content: 
+            path: /uploads/hayley-laugh.png
+            alt: Hayley profile image
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
+          content:
+            path: /uploads/session.png
+            alt: Reiki session
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
+          content:
+            path: /uploads/dance-class.png
+            alt: Reiki session
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
+          content:
+            path: /uploads/hayley-stretch.png
+            alt: Reiki session
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
+          content:
+            path: /uploads/about-hayley.png
+            alt: Reiki session
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
+          content:
+            path: /uploads/heart.png
+            alt: Reiki session
+            style:
+              shadow: true
+  - _bookshop_name: cloudcannon/structural/spacer
+    style:
+      height: 96
   - _bookshop_name: cloudcannon/sections/bg-image-content-block
     content:
       logo:
@@ -187,10 +223,20 @@ sections:
           style:
             heading_level: h2
             text_color: Primary
+            font_type: Secondary
         - _bookshop_name: cloudcannon/simple/paragraph
           content:
             text: >-
-              Ready to embark on a journey of movement and mindfulness? Hayley is here to answer your questions and help you find your way. Get in touch today!
+              Ready to embark on a journey of movement and mindfulness? Hayley is here to help you find your way. 
+        - _bookshop_name: cloudcannon/simple/button
+          content:
+            text: Frequently asked questions
+            url: /contact/
+            open_in_new_tab: false
+          style:
+            type: Secondary
+            size: Responsive
+            disabled: false
     style:
       content_width: Small
       content_alignment: Center
