@@ -9,132 +9,40 @@ seo:
   open_graph_type:
   no_index: false
 sections:
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 90
-  - _bookshop_name: cloudcannon/sections/hero-cta
+  - _bookshop_name: cloudcannon/sections/hero-full-width
     content:
-      logo:
-        path: /uploads/share-logo.svg
-        alt: Share logo
+      logo: 
+        path: 
+        alt:
+      heading: Embrace your essence
+      paragraph: >-
+        Rooted in authenticity and presence. Join me to explore mindful movement and self-discovery.
       blocks:
-        - _bookshop_name: cloudcannon/simple/headline
-          content:
-            text: Forget about the bill and live in the moment.
-          style:
-            heading_level: h1
-            text_color: Primary
-        - _bookshop_name: cloudcannon/simple/button
-          content:
-            text: Download the app
-            url: /
-            open_in_new_tab: false
-          style:
-            type: Primary
-            size: Responsive
-            disabled: false
+
     style:
-      content_width: Medium
-      content_alignment: Center
+      content_width: Small
+      content_alignment: Left
       include_background_color: false
       background_color: '#F0F0F0'
-      include_background_image: false
-      background_image_path: /uploads/hero.png
+      include_background_image: true
+      background_image_path: /uploads/hero-hayley.png
       include_background_overlay: false
       background_overlay:
         gradient_type: Linear
         color: rgba(0, 0, 0, 0.25)
       vertical_alignment: Middle
-  - _bookshop_name: cloudcannon/sections/hero-image
-    content:
-      path: /uploads/hero.png
-      alt: Share app
-    style:
-      content_width: Large
-      content_alignment: Center
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 200
-  - _bookshop_name: cloudcannon/sections/logo-ticker
-    content:
-      logos:
-        - image: /uploads/fordes.png
-          alt: Fordes logo
-          link: /
-        - image: /uploads/fifetracker.png
-          alt: Fifetracker logo
-          link: /
-        - image: /uploads/ccc.svg
-          alt: CCC logo
-          link: /
-        - image: /uploads/thyme.svg
-          alt: Thyme logo
-          link: /
-    style:
-      height: 45
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 120
-  - _bookshop_name: cloudcannon/sections/two-columns
-    content:
-      left_column:
-        style:
-          content_alignment: Left
-          vertical_alignment: Top
-          custom_background_color: true
-          background_color: '#f5f5f5'
-        content:
-          blocks:
-            - _bookshop_name: cloudcannon/simple/headline
-              content:
-                text: Track the balance
-              style:
-                heading_level: h3
-                text_color: Primary
-            - _bookshop_name: cloudcannon/simple/paragraph
-              content:
-                text: >-
-                  Nullam eleifend tortor nec diam eleifend, sed fermentum ex
-                  maximus. Nulla nec elit ex.
-            - _bookshop_name: cloudcannon/image
-              content:
-                path: /uploads/owings.png
-                alt:
-              style:
-                shadow: true
-      right_column:
-        style:
-          content_alignment: Left
-          vertical_alignment: Top
-          custom_background_color: true
-          background_color: '#f5f5f5'
-        content:
-          blocks:
-            - _bookshop_name: cloudcannon/simple/headline
-              content:
-                text: Share the bill
-              style:
-                heading_level: h3
-                text_color: Primary
-            - _bookshop_name: cloudcannon/simple/paragraph
-              content:
-                text: >-
-                  Duis faucibus metus nec est finibus facilisis. Integer
-                  sagittis dolor ut vehicula gravida.
-            - _bookshop_name: cloudcannon/image
-              content:
-                path: /uploads/payment.png
-                alt:
-              style:
-                shadow: true
-    style:
-      gap: 40
+      curved_edges: true
+      overlap_previous: false
+      z_index_20: true
   - _bookshop_name: cloudcannon/sections/custom
-    section_name: My section
+    section_name: about
     include_background_color: true
     background_color: '#f5f5f5'
     include_background_image: false
     background_image_path:
+    curved_edges: true
+    overlap_previous: true
+    z_index_10: true
     content_blocks:
       _bookshop_name: cloudcannon/structural/content_blocks
       content:
@@ -144,26 +52,115 @@ sections:
               blocks:
                 - _bookshop_name: cloudcannon/simple/headline
                   content:
-                    text: Pay your share
+                    text: About
                   style:
                     heading_level: h3
                     text_color: Primary
                 - _bookshop_name: cloudcannon/simple/paragraph
                   content:
                     text: >-
-                      Interdum et malesuada fames ac ante ipsum primis in
-                      faucibus. Cras accumsan tristique purus non malesuada.
+                      Hello, my name is Hayley Uberti. My journey from professional dancer to yoga and dance instructor is rooted in healing and transformation. With two decades of dance experience and training from a traditional yoga master in India, I guide you to discover your inner rhythm and find balance. Join me for transformative retreats and classes
             style:
               flow: Vertical
-              vertical_alignment: Middle
+              vertical_alignment: Top
               custom_background_color: false
               background_color: '#ffffff'
-          - _bookshop_name: cloudcannon/image
+          - _bookshop_name: cloudcannon/image-circle
             content:
-              path: /uploads/confirm.png
+              path: /uploads/profile-hayley.webp
               alt: Screenshot of payment success screen in Share app
             style:
               shadow: true
+              shape: Rounded
+      style:
+        flow: Horizontal
+        vertical_alignment: Middle
+        custom_background_color: false
+        background_color: '#ffffff'
+  - _bookshop_name: cloudcannon/sections/custom
+    section_name: My section
+    include_background_color: true
+    background_color: '#E3D9CA'
+    include_background_image: false
+    background_image_path:
+    curved_edges: true
+    overlap_previous: true
+    content_blocks:
+      _bookshop_name: cloudcannon/structural/content_blocks
+      content:
+        blocks:
+          - _bookshop_name: cloudcannon/structural/content_blocks
+            content:
+              blocks:
+                - _bookshop_name: cloudcannon/simple/headline
+                  content:
+                    text: Offerings
+                  style:
+                    heading_level: h3
+                    text_color: Primary
+                - _bookshop_name: cloudcannon/simple/paragraph
+                  content:
+                    text: >-
+                      Discover the harmonious blend of movement and mindfulness. Hayley's offerings weave together her extensive experience in dance and yoga, creating a holistic path to well-being. Explore the transformative power of both practices.
+                - _bookshop_name: cloudcannon/simple/button
+                  content:
+                    text: Learn more 
+                    url: /offerings/
+                    open_in_new_tab: false
+                  style:
+                    type: Secondary
+                    size: Responsive
+                    disabled: false
+            style:
+              flow: Vertical
+              vertical_alignment: Top
+              custom_background_color: false
+              background_color: '#ffffff'
+          - _bookshop_name: cloudcannon/sections/image-stack
+            content:
+              items:
+                - image:
+                    path: /uploads/hayley-yoga.png
+                    alt: Hayley yoga
+                  blocks:
+                    - _bookshop_name: cloudcannon/simple/headline
+                      content:
+                        text: Yoga
+                      style:
+                        heading_level: h4
+                        text_color: Primary
+                    - _bookshop_name: cloudcannon/simple/paragraph
+                      content:
+                        text: >-
+                          Rooted in traditional Hatha and enriched by advanced training, Hayley's yoga classes offer a journey of self-discovery and physical balance.
+                - image:
+                    path: /uploads/hayley-dance.png
+                    alt: Hayley dance
+                  blocks:
+                    - _bookshop_name: cloudcannon/simple/headline
+                      content:
+                        text: Dance
+                      style:
+                        heading_level: h4
+                        text_color: Primary
+                    - _bookshop_name: cloudcannon/simple/paragraph
+                      content:
+                        text: >-
+                          From a foundation in professional contemporary dance to a lifelong passion for movement, Hayley's dance sessions ignite joy and expression.
+                - image:
+                    path: /uploads/reiki.jpeg
+                    alt: Hayley reiki
+                  blocks:
+                    - _bookshop_name: cloudcannon/simple/headline
+                      content:
+                        text: Reiki
+                      style:
+                        heading_level: h4
+                        text_color: Primary
+                    - _bookshop_name: cloudcannon/simple/paragraph
+                      content:
+                        text: >-
+                          In the spirit of continual learning, Hayley is also a Reiki master. Sessions support nervous system regulation, emotional clarity, and a grounded sense of wellbeing.
       style:
         flow: Horizontal
         vertical_alignment: Middle
@@ -171,197 +168,50 @@ sections:
         background_color: '#ffffff'
   - _bookshop_name: cloudcannon/structural/spacer
     style:
-      height: 180
-  - _bookshop_name: cloudcannon/sections/one-column
+      height: 120
+  - _bookshop_name: cloudcannon/sections/gallery-grid
     content:
-      blocks:
-        - _bookshop_name: cloudcannon/simple/headline
+      images: 
+        - _bookshop_name: cloudcannon/image
+          content: 
+            path: /uploads/hayley-laugh.png
+            alt: Hayley profile image
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
           content:
-            text: How does share app work?
-          style:
-            heading_level: h2
-            text_color: Primary
-        - _bookshop_name: cloudcannon/structural/spacer
-          style:
-            height: 80
-        - _bookshop_name: cloudcannon/embed
+            path: /uploads/session.png
+            alt: Reiki session
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
           content:
-            url: >-
-              https://player.vimeo.com/video/622005181?h=cf41e0814a&app_id=122963
-    style:
-      custom_background_color: false
-      background_color: '#f5f5f5'
-      content_alignment: Center
-      content_width: Large
+            path: /uploads/dance-class.png
+            alt: Reiki session
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
+          content:
+            path: /uploads/hayley-stretch.png
+            alt: Reiki session
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
+          content:
+            path: /uploads/about-hayley.png
+            alt: Reiki session
+            style:
+              shadow: true
+        - _bookshop_name: cloudcannon/image
+          content:
+            path: /uploads/heart.png
+            alt: Reiki session
+            style:
+              shadow: true
   - _bookshop_name: cloudcannon/structural/spacer
     style:
-      height: 160
-  - _bookshop_name: cloudcannon/sections/one-column
-    content:
-      blocks:
-        - _bookshop_name: cloudcannon/quote
-          content:
-            quote: >-
-              Orci varius natoque penatibus et magnis dis parturient montes,
-              nascetur ridiculus mus. Mauris sed tempus odio, vel malesuada
-              enim. Donec aliquet at lectus eget accumsan.
-            source: Quote source
-            image: /uploads/quote-source.png
-          style:
-            content_alignment: Center
-    style:
-      custom_background_color: false
-      background_color: '#f5f5f5'
-      content_alignment: Center
-      content_width: Medium
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 160
-  - _bookshop_name: cloudcannon/sections/two-columns
-    content:
-      left_column:
-        style:
-          content_alignment: Left
-          vertical_alignment: Middle
-          custom_background_color: false
-          background_color: '#f0f0f0'
-        content:
-          blocks:
-            - _bookshop_name: cloudcannon/simple/headline
-              content:
-                text: Why is Share the best cost tracking app for you?
-              style:
-                heading_level: h3
-                text_color: Primary
-            - _bookshop_name: cloudcannon/simple/paragraph
-              content:
-                text: >-
-                  #### Categories and track expenses
-
-
-                  Morbi vel justo tempus, euismod metus eget, vehicula velit.
-                  Nunc mollis pharetra nibh, ut malesuada lectus dignissim ut.
-                  Fusce vel sodales orci.
-
-
-                  #### Manage bills and debt repayments
-
-
-                  Curabitur nunc velit, elementum ac consequat quis, condimentum
-                  eu dolor. Vivamus sodales libero nisi, eget interdum dolor
-                  efficitur fringilla.
-
-
-                  #### Know when you’ve paid your share
-
-
-                  Aenean bibendum tincidunt felis a euismod. Proin dapibus
-                  accumsan mi eu ultrices.
-      right_column:
-        style:
-          content_alignment: Left
-          vertical_alignment: Top
-          custom_background_color: false
-          background_color: '#ffffff'
-        content:
-          blocks:
-            - _bookshop_name: cloudcannon/image
-              content:
-                path: /uploads/share-in-action.png
-                alt: Screenshot of the Share app overview page
-              style:
-                shadow: false
-    style:
-      gap: 160
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 160
-  - _bookshop_name: cloudcannon/sections/faq
-    content:
-      heading: Frequently asked questions
-      items:
-        - _bookshop_name: cloudcannon/accordion
-          content:
-            heading: What is a group?
-            text:
-              _bookshop_name: cloudcannon/simple/paragraph
-              content:
-                text: >-
-                  Duis accumsan mauris dui, a eleifend massa maximus eu. Aliquam
-                  a rhoncus dolor. In enim lectus, cursus sed auctor gravida,
-                  gravida nec justo. Quisque lacinia, lectus eget efficitur
-                  commodo, magna nulla efficitur elit, eget lacinia ligula quam
-                  at ligula. Orci varius natoque penatibus et magnis dis
-                  parturient montes, nascetur ridiculus mus. Mauris sed tempus
-                  odio, vel malesuada enim. Donec aliquet at lectus eget
-                  accumsan
-          style:
-            content_width: Full
-            content_alignment: Center
-        - _bookshop_name: cloudcannon/accordion
-          content:
-            heading: Who can use Share?
-            text:
-              _bookshop_name: cloudcannon/simple/paragraph
-              content:
-                text: >-
-                  Duis accumsan mauris dui, a eleifend massa maximus eu. Aliquam
-                  a rhoncus dolor. In enim lectus, cursus sed auctor gravida,
-                  gravida nec justo. Quisque lacinia, lectus eget efficitur
-                  commodo, magna nulla efficitur elit, eget lacinia ligula quam
-                  at ligula. Orci varius natoque penatibus et magnis dis
-                  parturient montes, nascetur ridiculus mus. Mauris sed tempus
-                  odio, vel malesuada enim. Donec aliquet at lectus eget
-                  accumsan
-          style:
-            content_width: Full
-            content_alignment: Center
-        - _bookshop_name: cloudcannon/accordion
-          content:
-            heading: How do payment integrations work?
-            text:
-              _bookshop_name: cloudcannon/simple/paragraph
-              content:
-                text: >-
-                  Duis accumsan mauris dui, a eleifend massa maximus eu. Aliquam
-                  a rhoncus dolor. In enim lectus, cursus sed auctor gravida,
-                  gravida nec justo. Quisque lacinia, lectus eget efficitur
-                  commodo, magna nulla efficitur elit, eget lacinia ligula quam
-                  at ligula. Orci varius natoque penatibus et magnis dis
-                  parturient montes, nascetur ridiculus mus. Mauris sed tempus
-                  odio, vel malesuada enim. Donec aliquet at lectus eget
-                  accumsan
-          style:
-            content_width: Full
-            content_alignment: Center
-        - _bookshop_name: cloudcannon/accordion
-          content:
-            heading: How do you calculate currency conversions?
-            text:
-              _bookshop_name: cloudcannon/simple/paragraph
-              content:
-                text: >-
-                  Duis accumsan mauris dui, a eleifend massa maximus eu. Aliquam
-                  a rhoncus dolor. In enim lectus, cursus sed auctor gravida,
-                  gravida nec justo. Quisque lacinia, lectus eget efficitur
-                  commodo, magna nulla efficitur elit, eget lacinia ligula quam
-                  at ligula. Orci varius natoque penatibus et magnis dis
-                  parturient montes, nascetur ridiculus mus. Mauris sed tempus
-                  odio, vel malesuada enim. Donec aliquet at lectus eget
-                  accumsan
-          style:
-            content_width: Full
-            content_alignment: Center
-    style:
-      content_alignment: Center
-      content_width: Medium
-      borders: false
-      custom_background_color: true
-      background_color: '#f5f5f5'
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 200
-  - _bookshop_name: cloudcannon/sections/hero-cta
+      height: 96
+  - _bookshop_name: cloudcannon/sections/bg-image-content-block
     content:
       logo:
         path:
@@ -369,17 +219,22 @@ sections:
       blocks:
         - _bookshop_name: cloudcannon/simple/headline
           content:
-            text: Share the moment. Sort the bill later.
+            text: Connect with Hayley
           style:
             heading_level: h2
-            text_color: Secondary
+            text_color: Primary
+            font_type: Secondary
+        - _bookshop_name: cloudcannon/simple/paragraph
+          content:
+            text: >-
+              Ready to embark on a journey of movement and mindfulness? Hayley is here to help you find your way. 
         - _bookshop_name: cloudcannon/simple/button
           content:
-            text: Download the app
-            url: /
+            text: Frequently asked questions
+            url: /contact/
             open_in_new_tab: false
           style:
-            type: Primary
+            type: Secondary
             size: Responsive
             disabled: false
     style:
@@ -388,56 +243,12 @@ sections:
       include_background_color: false
       background_color: '#F0F0F0'
       include_background_image: true
-      background_image_path: /uploads/cheers.png
-      include_background_overlay: false
+      background_image_path: /uploads/connect-hayley.jpg
+      include_background_overlay: true
       background_overlay:
-        gradient_type: Linear
-        color: rgba(0, 0, 0, 0.25)
+        gradient_type: Radial
+        color: rgba(0, 0, 0, 0.65)
       vertical_alignment: Middle
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 200
-  - _bookshop_name: cloudcannon/sections/one-column
-    content:
-      blocks:
-        - _bookshop_name: cloudcannon/socials
-          content:
-            logo_links:
-              - url: https://www.facebook.com/CloudCannon
-                logo: /uploads/facebook.svg
-                alt: Facebook logo
-                open_in_new_tab: true
-              - url: https://twitter.com/CloudCannon
-                logo: /uploads/twitter.svg
-                alt: Twitter logo
-                open_in_new_tab: true
-              - url: https://instagram.com
-                logo: /uploads/instagram.svg
-                alt: Instagram logo
-                open_in_new_tab: true
-          style:
-            content_alignment: Center
-    style:
-      custom_background_color: false
-      background_color: '#f5f5f5'
-      content_alignment: Center
-      content_width: Large
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 200
-  - _bookshop_name: cloudcannon/sections/one-column
-    content:
-      blocks:
-        - _bookshop_name: cloudcannon/simple/paragraph
-          content:
-            text: © 2022 Share App.
-    style:
-      custom_background_color: false
-      background_color: '#f5f5f5'
-      content_alignment: Center
-      content_width: Large
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 200
-
+      curved_edges: false
+      overlap_previous: true
 ---

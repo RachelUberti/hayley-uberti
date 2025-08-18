@@ -1,6 +1,6 @@
 links:
   - name: About
-    url: /homepage/#about
+    url: '#about'
   - name: Offerings
     url: /offerings/
   - name: Retreats

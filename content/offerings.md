@@ -27,6 +27,7 @@ sections:
   - _bookshop_name: cloudcannon/structural/spacer
     style:
       height: 96
+
   - _bookshop_name: cloudcannon/sections/two-columns
     content:
       left_column:
@@ -104,11 +105,6 @@ sections:
 
                   You’re welcome to stay and tour the farm with growing organic produce on site 🥕🥬
 
-
-                  Please don’t hesitate to DM any questions 💌
-
-
-                  Much love, Hayley xx
 
             - _bookshop_name: cloudcannon/simple/button
               content:
