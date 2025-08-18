@@ -36,11 +36,11 @@
         background-color: transparent;
         border: 1px solid var(--color-body);
         &:hover {
-            background-color: var(--color-secondary-dark);
+            background-color: var(--color-primary-hover-hay);
         }
 
         &:active {
-            background-color: var(--color-secondary-light);
+            background-color: var(--color-primary-hover-hay);
         }
     }
     &.--disabled {
