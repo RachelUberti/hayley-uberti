@@ -1,0 +1,60 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+    - simple_blocks
+  label: Quote
+  description:
+  icon:
+  tags: []
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  content:
+    text: Quote
+  style:
+    heading_level: h1
+    text_color: Primary
+    font_type: Primary
+    font_size: Medium
+    italic: false
+
+# Overrides any fields in the blueprint when viewing this component in the component browser
+preview:
+  content:
+    text: Hayley is a passionate yoga teacher who is dedicated to helping her students achieve their full potential.
+
+# Any extra CloudCannon inputs configuration to apply to the blueprint
+_inputs:
+  heading_level:
+    comment: The heading level, used for SEO. There should only be one h1 per page.
+    type: select
+    options:
+      values:
+        - h1
+        - h2
+        - h3
+        - h4
+  text_color:
+    type: select
+    options:
+      values:
+        - Primary
+        - Secondary
+  font_type:
+    type: select
+    options:
+      values:
+        - Primary
+        - Secondary
+  font_size:
+    type: select
+    options:
+      values:
+        - Small
+        - Medium
+        - Large
+        - Extra Large
+  italic:
+    type: switch
+    comment: Apply italic styling to the quote text

@@ -1,0 +1,7 @@
+{{ $classes := printf "c-quote --%s --%s-font --%s-size" (.style.text_color | lower) (.style.font_type | lower) (.style.font_size | lower | replace " " "-") }}
+{{ if .style.italic }}
+    {{ $classes = printf "%s --italic" $classes }}
+{{ end }}
+{{ printf `<%s class="%s">` .style.heading_level $classes | safeHTML}}
+    {{ .content.text }}
+{{ printf `</%s>` .style.heading_level | safeHTML }}
