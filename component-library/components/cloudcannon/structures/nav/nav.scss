@@ -23,6 +23,13 @@
         display: inline-flex;
         align-items: center;
         gap: 12px;
+        text-decoration: none;
+        color: inherit;
+        transition: opacity 0.2s ease;
+
+        &:hover {
+            opacity: 0.8;
+        }
 
         .__logo {
             height: 36px;
@@ -32,7 +39,6 @@
 
         .__name {
             margin: 0;
-            font-weight: var(--font-weight-large);
             color: var(--color-body);
         }
     }
@@ -51,6 +57,13 @@
             color: var(--color-body);
             font-weight: var(--font-weight-large);
             text-decoration: none;
+            transition: border-bottom 0.2s ease;
+            border-bottom: 2px solid transparent;
+
+            &:hover {
+                border-bottom: 2px solid var(--color-primary);
+                margin-bottom: -4px;
+            }
         }
 
         li:last-child a {
@@ -65,10 +78,15 @@
             color: var(--color-body);
             text-decoration: none;
             box-shadow: 0 0 0 1px rgba(0,0,0,0.05) inset;
-        }
+            border-bottom: none;
+            transition: background-color 0.2s ease;
 
-        li:last-child a:hover {
-            background-color: var(--color-primary-hover-hay);
+            &:hover {
+                background-color: var(--color-primary-hover-hay);
+                text-decoration: none;
+                border-bottom: none;
+                margin-bottom: 0px;
+            }
         }
     }
 }

@@ -1,8 +1,8 @@
 <nav class="c-nav" id="site-nav">
-    <div class="__brand">
+    <a href="/" class="__brand">
         <img class="__logo" src="{{ .content.logo }}" alt="{{ site.Data.company.name }}">
         <p class="__name">{{ site.Data.company.name }}</p>
-    </div>
+    </a>
     <ul class="__links">
         {{ range .content.links }}
             <li><a href="{{ .url }}">{{ .name }}</a></li>
