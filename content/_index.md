@@ -231,7 +231,7 @@ sections:
         - _bookshop_name: cloudcannon/simple/button
           content:
             text: Frequently asked questions
-            url: /contact/
+            url: /faq/
             open_in_new_tab: false
           style:
             type: Secondary

@@ -98,7 +98,7 @@ sections:
       icon:
         path: /uploads/arrow.svg
     image_path: /uploads/about-hayley.png
-    background_color: "#7A8A87"
+    background_color: "#BDC6C5"
   - _bookshop_name: cloudcannon/structural/spacer
     style:
       height: 120

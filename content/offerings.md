@@ -338,7 +338,8 @@ sections:
             text: Connect with Hayley
           style:
             heading_level: h2
-            text_color: Secondary
+            text_color: Primary
+            font_type: Secondary
         - _bookshop_name: cloudcannon/simple/paragraph
           content:
             text: >-
@@ -346,7 +347,7 @@ sections:
         - _bookshop_name: cloudcannon/simple/button
           content:
             text: Frequently asked questions
-            url: /contact/
+            url: /faq/
             open_in_new_tab: false
           style:
             type: Secondary
