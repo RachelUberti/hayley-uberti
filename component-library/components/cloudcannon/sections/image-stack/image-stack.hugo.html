@@ -16,3 +16,28 @@
         </div>
     {{ end }}
 </div>
+
+<script>
+(function() {
+    const imageStack = document.querySelector('.c-image-stack');
+    if (!imageStack) return;
+    
+    const elements = imageStack.querySelectorAll('.__image-content-wrapper, hr');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate-in');
+                observer.unobserve(entry.target); // Only animate once
+            }
+        });
+    }, {
+        threshold: 0.2, // Trigger when 20% of element is visible
+        rootMargin: '0px 0px -50px 0px' // Start animation slightly before element is fully in view
+    });
+    
+    elements.forEach((element) => {
+        observer.observe(element);
+    });
+})();
+</script>
