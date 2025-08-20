@@ -20,7 +20,6 @@ blueprint:
     layout: Content Left
     content_width: Large
     content_alignment: Left
-    include_background_color: false
     background_color: "#F0F0F0"
     include_background_image: false
     background_image_path:
