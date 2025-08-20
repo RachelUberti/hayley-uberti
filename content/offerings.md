@@ -161,9 +161,6 @@ sections:
     style:
       gap: 48
       content_width: Medium
-  - _bookshop_name: cloudcannon/structural/spacer
-    style:
-      height: 120
   - _bookshop_name: cloudcannon/sections/two-columns
     content:
       left_column:
