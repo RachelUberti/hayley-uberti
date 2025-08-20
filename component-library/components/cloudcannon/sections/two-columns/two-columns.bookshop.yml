@@ -30,6 +30,7 @@ blueprint:
           - bookshop:structure:content_blocks
   style:
     gap: 40
+    mobile_order: Left First
 
 # Overrides any fields in the blueprint when viewing this component in the component browser
 preview:
@@ -42,6 +43,14 @@ _inputs:
       min: 5
       max: 200
       step: 1
+  mobile_order:
+    type: choice
+    options:
+      values:
+        - name: Left First
+          icon: align_horizontal_left
+        - name: Right First
+          icon: align_horizontal_right
   vertical_alignment:
     type: choice
     options:

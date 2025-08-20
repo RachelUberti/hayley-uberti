@@ -27,7 +27,143 @@ sections:
   - _bookshop_name: cloudcannon/structural/spacer
     style:
       height: 96
+  - _bookshop_name: cloudcannon/sections/two-columns
+    content:
+      left_column:
+      
+        style:
+          content_alignment: Left
+          vertical_alignment: Middle
+          custom_background_color: false
+          background_color: '#ffffff'
+        content:
+          blocks:
+            - _bookshop_name: cloudcannon/image
+              content:
+                path: /uploads/yoga-cafe.jpg
+                alt: Retreat
+              style:
+                shadow: false
+      right_column:
+        style:
+          content_alignment: Left
+          vertical_alignment: Top
+          custom_background_color: false
+          background_color: '#ffffff'
+        content:
+          blocks:
+            - _bookshop_name: cloudcannon/simple/headline
+              content:
+                text: Yoga 
+              style:
+                heading_level: h3
+                text_color: Primary
+            - _bookshop_name: cloudcannon/simple/paragraph
+              content:
+                text: >-
+                  🧘‍♀️ **Thursdays @ St Andrews Beach Shala**
 
+
+                  6:30am – Strong Flow
+
+
+                  7:30am – Slow Flow
+
+
+                  8:30am – Yin + Meditation
+
+
+
+                  🌿 **Saturdays @ Dromana Shala**
+
+
+                  9:30am – Slow Flow
+
+
+
+                  If you haven’t experienced one of Hayley’s magical classes yet, then now’s the time ✨
+
+
+            - _bookshop_name: cloudcannon/simple/button
+              content:
+                text: Contact for more information
+                url: /
+                open_in_new_tab: false
+              style:
+                type: Primary
+                size: Responsive
+                disabled: false
+    style:
+      gap: 48
+      content_width: Medium
+      mobile_order: Right First
+  - _bookshop_name: cloudcannon/sections/two-columns
+    content:
+      left_column:
+        style:
+          content_alignment: Left
+          vertical_alignment: Middle
+          custom_background_color: false
+          background_color: '#ffffff'
+        content:
+          blocks:
+            - _bookshop_name: cloudcannon/simple/headline
+              content:
+                text: Dance
+              style:
+                heading_level: h3
+                text_color: Primary
+            - _bookshop_name: cloudcannon/simple/paragraph
+              content:
+                text: >-
+                  **NEXT TERM:**  
+
+                  $107 for 6 weeks. 
+
+
+                  Mondays 10:15am MORNINGTON
+                  https://www.trybooking.com/CLMEW
+
+
+                  Mondays 11:40am MT MARTHA 
+                  https://www.trybooking.com/CLKRQ  
+
+
+                  Tuesdays 6:45pm SORRENTO
+                  https://www.trybooking.com/CLKSH  
+
+
+                  Wednesdays 11:30am ROSEBUD 
+                  https://www.trybooking.com/CLKSN  
+
+
+                  Wednesdays 5pm DROMANA 
+                  https://www.trybooking.com/CLKTF  
+
+
+                  Don’t hesitate to DM any questions ❤️
+
+
+      right_column:
+        style:
+          content_alignment: Left
+          vertical_alignment: Top
+          custom_background_color: false
+          background_color: '#ffffff'
+        content:
+          blocks:
+            - _bookshop_name: cloudcannon/image
+              content:
+                path: /uploads/dance-class.png
+                alt: Retreat
+              style:
+                shadow: false
+    style:
+      gap: 48
+      content_width: Medium
+  - _bookshop_name: cloudcannon/structural/spacer
+    style:
+      height: 120
   - _bookshop_name: cloudcannon/sections/two-columns
     content:
       left_column:
@@ -118,6 +254,7 @@ sections:
     style:
       gap: 48
       content_width: Medium
+      mobile_order: Right First
   - _bookshop_name: cloudcannon/sections/two-columns
     content:
       left_column:
@@ -201,7 +338,7 @@ sections:
             text: Connect with Hayley
           style:
             heading_level: h2
-            text_color: Primary
+            text_color: Secondary
         - _bookshop_name: cloudcannon/simple/paragraph
           content:
             text: >-

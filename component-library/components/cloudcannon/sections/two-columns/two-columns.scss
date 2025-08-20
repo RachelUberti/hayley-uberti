@@ -7,6 +7,48 @@
 
     @media screen and (max-width: 599px) {
         flex-flow: column;
+        gap: 20px;
+
+        // Ensure order works on mobile
+        .column {
+            order: 0; // Reset order
+            padding: 30px 20px;
+
+            // Make text smaller on mobile
+            h1, h2, h3, h4 {
+                font-size: var(--font-size-medium);
+                line-height: var(--line-height-medium);
+            }
+
+            p {
+                font-size: var(--font-size-body);
+                line-height: var(--line-height-body);
+            }
+
+            .c-headline {
+                font-size: var(--font-size-medium);
+                line-height: var(--line-height-medium);
+            }
+
+            .c-paragraph {
+                font-size: var(--font-size-body);
+                line-height: var(--line-height-body);
+            }
+        }
+
+        // Mobile order using data attributes
+        &[data-mobile-order="left-first"] .column:nth-child(1) {
+            order: 1;
+        }
+        &[data-mobile-order="left-first"] .column:nth-child(2) {
+            order: 2;
+        }
+        &[data-mobile-order="right-first"] .column:nth-child(1) {
+            order: 2;
+        }
+        &[data-mobile-order="right-first"] .column:nth-child(2) {
+            order: 1;
+        }
     }
 
     >.column {

@@ -9,6 +9,21 @@ seo:
   open_graph_type:
   no_index: false
 sections:
+  - _bookshop_name: cloudcannon/sections/hero-right-image
+    content:
+      style: 
+        content_alignment: Left 
+      blocks:
+        - _bookshop_name: cloudcannon/simple/headline
+          content:
+            text: Retreats
+          style:
+            heading_level: h1
+            text_color: Primary
+            font_type: Secondary
+      icon:
+        path: /uploads/arrow.svg
+    image_path: /uploads/water.png
   - _bookshop_name: cloudcannon/structural/spacer
     style:
       height: 120

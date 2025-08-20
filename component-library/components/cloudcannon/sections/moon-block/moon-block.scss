@@ -4,7 +4,10 @@
     max-height: 280px;
     overflow: hidden;
     
-    
+    @media screen and (max-width: 599px) {
+        min-height: 380px;
+    }
+
     &.--curved-edges {
         border-radius: 0 0 50px 50px;
         margin-top: 0px;

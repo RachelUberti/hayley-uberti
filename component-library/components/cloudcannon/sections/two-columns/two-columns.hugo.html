@@ -1,4 +1,9 @@
-<section class="c-two-columns" style="column-gap: {{ .style.gap }}px;">
+{{ $order := "left-first" }}
+{{ if eq .style.mobile_order "Right First" }}
+    {{ $order = "right-first" }}
+{{ end }}
+
+<section class="c-two-columns" data-mobile-order="{{ $order }}" style="column-gap: {{ .style.gap }}px;">
     {{ with .content.left_column }}
         <div class="column --{{ .style.content_alignment | lower }} --{{ .style.vertical_alignment | lower }}"
         {{ if .style.custom_background_color }} style="background-color: {{ .style.background_color }};" {{ end }}>
